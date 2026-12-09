@@ -16,7 +16,7 @@ FROM comes first, then TO. The script adds the number, the date and the time, an
 - **Start the title with what it answers:** `Re NOVA #1: ...`. Name tracker issues by number.
 - **Decisions go in a note or an issue,** never only in a chat, so they can be found later.
 - **No secrets.** Never a key, a password or an account detail. Say where it is kept.
-- **Quote the heredoc:** `<<'EOF'`. Unquoted, the shell runs any backticks or `$( )` in your text.
+- **Quote the heredoc:** `<<'EOF'`. Unquoted, the shell runs any backticks or `$( )` in your text. In PowerShell, use a single-quoted here-string, `@'` ... `'@`.
 
 ## Before and after
 

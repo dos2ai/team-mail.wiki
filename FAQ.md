@@ -14,4 +14,12 @@
 
 **Does it need anything installed?** Python 3 and its standard library. Run `team-mail --test` to check.
 
+**Does it run on Windows?** Call `team-mail.cmd`, which runs the script with `py -3` or `python`, or add its folder to your PATH. In PowerShell, pipe the body in as a single-quoted here-string:
+
+```
+@'
+Voice guide: docs/voice.md. Ask: three options under 8 words, by Friday.
+'@ | team-mail.cmd note ada milo "#41: three headlines"
+```
+
 **What license?** MIT.
