@@ -37,7 +37,6 @@ team-mail who                 everyone's unread count and purpose
 
 ```
 team-mail tidy               per sender, keep the newest read note and every unread one; archive the rest
-team-mail archive ada milo 5 notes from ada to milo: keep the last 5, archive the rest
 ```
 
 Archived notes are never deleted. `show` and `find` still reach them, an unread note always shows in its reader's inbox, and numbering carries on.
